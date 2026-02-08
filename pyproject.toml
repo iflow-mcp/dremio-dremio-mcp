@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "dremioai"
+name = "iflow-mcp_dremio-dremio-mcp"
 version = "0.1.0"
 description = "Foundation for llm integration with Dremio"
 readme = "README.md"
@@ -41,12 +41,8 @@ dependencies = [
     "uvicorn>=0.34.0",
 ]
 
-[tool.setuptools]
-package-dir = {"" = "src"}
-
-[tool.setuptools.packages.find]
-where = ["src"]
-include = ["dremioai*"]
+[tool.hatch.build.targets.wheel]
+packages = ["src/dremioai"]
 
 [project.scripts]
 dremio-mcp-server = "dremioai.servers.mcp:cli"

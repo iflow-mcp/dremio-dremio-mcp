@@ -1,0 +1,7 @@
+dremio:
+  uri: "https://test.example.com:9047"
+  pat: "test_token_12345"
+  enable_search: false
+  allow_dml: false
+tools:
+  server_mode: FOR_SELF
